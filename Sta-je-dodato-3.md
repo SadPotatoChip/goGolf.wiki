@@ -1,0 +1,4 @@
+- Dodala sam meni
+- Promenila pocetnu stranicu
+- Sledece sto treba je da dodam opcije
+- I sredim nivoe
