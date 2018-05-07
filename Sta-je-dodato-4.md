@@ -1,0 +1,8 @@
+- ucitala sam texturu za lopticu
+- skroz sredila 2, 3, 5 nivo
+- dodala rupu u koju loptica treba da upadne
+- dodala da kad se detektuje da je pogodjena rupa, predje na sledeci nivo
+- dodala kontrole u meni
+- omogucila da kada je kursor na ikonicu menija, meni se otvori a ako se kursor skloni, zatvara se (nestaje)
+- trebam jos da sredim meni do kraja (preostale dve opcije)
+- ako stignem dodacu pauzu i da se loptica rotira
