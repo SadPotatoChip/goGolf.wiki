@@ -1,0 +1,18 @@
+- Omogucen prelaz na bilo koji nivo
+- - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- Ja:
+- Izbaciti trecu opciju iz menija
+- a dodati zvucnik u glanom meniju da se muzika pali/gasi klikom na njega
+- umesto onog pravougaonika u levels dodati takvu pozadinu
+- ubaciti novu sliku u levels koja sadrzi i 1, 4 nivo kad se oni naprave
+- - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- ako stignem:
+- dodati pauzu (inace promeniti sliku u controls, da nema pauzu)
+- dodati da moze da se bira loptica
+- omoguciti rotaciju loptice
+- omoguciti full-screen
+- - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- Nikola:
+- skloniti lopticu, indikator, hole da se ne pojavljuje na svakoj str nego samo na nivoima
+- napraviti 1, 4 nivo
+- skloniti one pravougaonike sto se pojavljuju sa strane svuda
